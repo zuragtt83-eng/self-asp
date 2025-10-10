@@ -22,12 +22,11 @@ interface ThemeProviderProps {
 }
 
 export function ThemeProvider({ children }: ThemeProviderProps) {
-  // Start with default values to avoid SSR mismatch
+
   const [theme, setTheme] = useState(false);
   const [languege, setLanguege] = useState(true);
-  const [mounted, setMounted] = useState(false); // track client mount
+  const [mounted, setMounted] = useState(false); 
 
-  // Only run on client
   useEffect(() => {
     const storedTheme = localStorage.getItem("theme");
     const storedLanguege = localStorage.getItem("languege");
@@ -38,7 +37,7 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
     setMounted(true);
   }, []);
 
-  // Update localStorage when values change
+
   useEffect(() => {
     if (mounted) localStorage.setItem("theme", theme.toString());
   }, [theme, mounted]);
@@ -47,7 +46,7 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
     if (mounted) localStorage.setItem("languege", languege.toString());
   }, [languege, mounted]);
 
-  // Avoid rendering children until mounted to prevent hydration errors
+
   if (!mounted) return null;
 
   return (

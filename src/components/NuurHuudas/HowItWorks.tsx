@@ -12,6 +12,7 @@ import next from "../../../public/Images/Logo/next.png";
 import awards from "../../../public/Images/Logo/awards.png";
 import tailwind from "../../../public/Images/Logo/tailwind.png";
 import motionP from "../../../public/Images/Logo/motion.png";
+import Link from "next/link";
 
 export default function HowItWorks() {
   const { theme, languege } = useThemeContext();
@@ -37,7 +38,7 @@ export default function HowItWorks() {
   const [inputValue, setInputValue] = useState("");
   return (
     <div
-      className={`h-auto min-h-screen p-8 transition-colors duration-500 w-[100vw] ${
+      className={`h-auto min-h-screen p-8 transition-colors duration-500 w-full py-20 px-6 md:px-20  ${
         theme ? "bg-black" : "bg-white"
       }`}
     >
@@ -65,12 +66,12 @@ export default function HowItWorks() {
             theme ? "text-white" : "text-black"
           }`}
         >
-          {languege ? "Таны брэнд илүү сайн зүйлд" : "Your brand "}
+          {languege ? "Та  илүү сайн зүйлд" : "Your self "}
           <span className="italic font-serif font-normal">
-            {languege ? "хүрэх ёстой" : "Deserves"}
+            {languege ? "" : "Deserves"}
           </span>
           <br />
-          {languege ? "тэгэх эрхтэй" : "better"}
+          {languege ? "хүрэх ёстой" : "better"}
         </motion.h1>
       </div>
 
@@ -167,17 +168,15 @@ export default function HowItWorks() {
           </div>
           <p className={`${theme ? "text-gray-300" : "text-gray-600"} mb-6`}>
             {languege
-              ? "150+ дэлхий даяарх сэтгэл хангалуун үйлчлүүлэгчид"
-              : "150+ Happy clients worldwide"}
+              ? "дэлхий даяарх сэтгэл хангалуун үйлчлүүлэгчид mybe"
+              : " Happy clients worldwide mybe"}
           </p>
           <div className="relative w-full h-64 flex items-center justify-center">
             <div className="relative w-48 h-48">
-              {/* CENTER (not rotated) */}
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                 <p className="text-xl font-bold">Self-Aspect™</p>
               </div>
 
-              {/* ROTATING GROUP */}
               <div
                 className="absolute inset-0"
                 style={{ transformOrigin: "50% 50%" }}
@@ -190,17 +189,15 @@ export default function HowItWorks() {
                   }}
                 >
                   {[...Array(6)].map((_, i) => {
-                    const angle = i * 60; // 360 / 6 = 60deg
+                    const angle = i * 60;
                     return (
                       <div
                         key={i}
                         className="absolute top-1/2 left-1/2"
-                        // center the wrapper, then rotate it to the angle
                         style={{
                           transform: `translate(-50%, -50%) rotate(${angle}deg)`,
                         }}
                       >
-                        {/* the dot: push it outward, then counter-rotate so it's upright */}
                         <div
                           className="w-10 h-10 rounded-full bg-gray-400 border-4 border-white"
                           style={{
@@ -214,7 +211,6 @@ export default function HowItWorks() {
               </div>
             </div>
 
-            {/* Inline CSS for the spin (you can move this into globals.css) */}
             <style jsx>{`
               @keyframes spin {
                 to {
@@ -229,7 +225,7 @@ export default function HowItWorks() {
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className={`col-span-12 lg:col-span-3 lg:row-span-2 rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden ${
+          className={`col-span-12 lg:col-span-3 lg:row-span-2 rounded-3xl p-8 flex flex-col shadow-2xl shadow-white justify-between relative overflow-hidden ${
             theme
               ? "bg-white text-black"
               : "bg-gradient-to-br from-gray-900 to-black text-white"
@@ -255,6 +251,7 @@ export default function HowItWorks() {
                 languege ? "Хязгаарлагдмал биш" : "Unlimited",
                 languege ? "Чөлөөтэй" : "Flexible ",
                 languege ? "Найдвартай" : "Trustworthy",
+                languege ? "Ухаалаг" : "Smart ",
               ].map((text, i) => (
                 <li key={i} className="flex items-center gap-2">
                   <FourPointedStar size={16} /> {text}
@@ -264,7 +261,15 @@ export default function HowItWorks() {
           </div>
 
           <button className="bg-white text-black px-6 py-3 rounded-full flex items-center gap-2 w-fit mt-6">
-            {languege ? "Эхлэх" : "Get started"}
+            {languege ? (
+              <Link href="/About-Us">
+                <p>Дэлгэрэнгүй</p>
+              </Link>
+            ) : (
+              <Link href="/About-Us">
+                <p>More Information</p>
+              </Link>
+            )}
             <ArrowRight className="w-4 h-4" />
           </button>
         </motion.div>

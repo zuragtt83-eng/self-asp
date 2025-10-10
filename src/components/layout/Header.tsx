@@ -53,7 +53,7 @@ export default function Header() {
 
         <nav className="hidden md:flex items-center gap-8 font-medium text-gray-700">
           <Link
-            href="/About-us"
+            href="/About-Us"
             className={`hover:text-gray-500 transition ${
               theme ? "text-white" : "text-black"
             }`}
@@ -61,7 +61,7 @@ export default function Header() {
             {languege ? "Бидний тухай" : "About"}
           </Link>
           <Link
-            href="/Contact-us"
+            href="/Contact-Us"
             className={`hover:text-gray-500 transition ${
               theme ? "text-white" : "text-black"
             }`}
@@ -116,10 +116,10 @@ export default function Header() {
 
       {menuOpen && (
         <div className="md:hidden flex flex-col items-center gap-6 py-6 bg-amber-50 shadow-lg">
-          <Link href="/About-us" onClick={() => setMenuOpen(false)}>
+          <Link href="/About-Us" onClick={() => setMenuOpen(false)}>
             About
           </Link>
-          <Link href="/Contact-us" onClick={() => setMenuOpen(false)}>
+          <Link href="/Contact-Us" onClick={() => setMenuOpen(false)}>
             Contact
           </Link>
 
