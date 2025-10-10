@@ -98,7 +98,7 @@ export default function Problem() {
             <Target className="w-10 h-10 mb-4" />
             <div className="w-90% h-3.5 bg-green-600 blur-xl"></div>
           </div>
-          <h3 className="text-2xl font-semibold mb-2">
+          <h3 className="text-2xl font-semibold mb-2 ">
             {languege ? "Боломжуудыг алдах" : "Missed opportunities"}
           </h3>
           <p className={`p-2 rounded-2xl ${theme ? "text-[#7e8087]" : ""}`}>

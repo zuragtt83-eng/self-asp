@@ -26,7 +26,7 @@ export default function Solution() {
 
   const leftX = useTransform(scrollYProgress, [0, 0.3], ["-55%", "-150%"]);
   const rightX = useTransform(scrollYProgress, [0, 0.3], ["55%", "150%"]);
-  const centerY = useTransform(scrollYProgress, [0, 1], ["100%", "-4\0%"]);
+  const centerY = useTransform(scrollYProgress, [0, 1], ["100%", "-40%"]);
 
   const StarRating = ({ filled = 1 }) => (
     <div className="flex items-center gap-1">
@@ -77,14 +77,14 @@ export default function Solution() {
                       Өөрийгөө
                     </span>
                   ) : (
-                    <span className="block text-2xl sm:text-4xl md:text-5xl lg:text-6xl">
+                    <span className="block text-2xl sm:text-4xl md:text-5xl lg:text-6xl italic font-serif font-normal">
                       The smarter
                     </span>
                   )}
                 </motion.div>
                 <motion.div>
                   {languege ? (
-                    <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug">
+                    <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug italic font-serif font-normal">
                       ухаалгаар
                     </span>
                   ) : (
@@ -100,7 +100,7 @@ export default function Solution() {
                 className="text-center font-bold whitespace-nowrap"
               >
                 {languege ? (
-                  <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug">
+                  <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug italic font-serif font-normal">
                     ойлгох
                   </span>
                 ) : (
@@ -113,7 +113,7 @@ export default function Solution() {
                     арга
                   </span>
                 ) : (
-                  <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug">
+                  <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug italic font-serif font-normal">
                     understand
                   </span>
                 )}
