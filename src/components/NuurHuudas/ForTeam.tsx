@@ -74,6 +74,7 @@ export default function ForTeam() {
                       <h3 className="text-lg md:text-xl font-bold">
                         {languege ? "Баг " : "Team"}
                       </h3>
+
                       <p className="text-sm md:text-base opacity-90 mt-2">
                         {languege
                           ? "Баг доторх харилцаа, үүрэг хуваарилалт буруу байвал бүтээмж багасна, маргаан нэмэгдэнэ."

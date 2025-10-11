@@ -167,17 +167,8 @@ export default function FAQSection() {
 
           <div className="lg:sticky lg:top-24">
             <div className="relative mb-8">
-              <div className="w-full h-80 bg-gradient-to-br from-fuchsia-500/20 to-purple-500/20 rounded-lg flex items-center justify-center">
-                <div className="text-6xl font-bold text-fuchsia-500/50">
-                  LOGO
-                </div>
-              </div>
-              <div className="absolute bottom-4 right-4 bg-fuchsia-500 rounded-full w-32 h-32 flex items-center justify-center shadow-lg">
-                <div className="text-center px-4">
-                  <div className="text-xs font-light leading-tight text-white whitespace-pre-line">
-                    {content.badge[lang]}
-                  </div>
-                </div>
+              <div className="w-full h-80 bg-gradient-to-br from-fuchsia-500/20 to-purple-500/20 bg-[url('/Images/Team/flat.jpg')] rounded-lg flex items-center justify-center">
+                <div className="text-6xl font-bold  bg-contain bg-center bg-no-repeat  flex items-center justify-center"></div>
               </div>
             </div>
 
